@@ -240,26 +240,25 @@
       <dl class="price-table">
         <div class="price-table__row">
           <dt class="price-table__name">LP制作</dt>
-          <dd class="price-table__note">デザインデータ支給の場合（デザイン込みは33,000円〜）</dd>
-          <dd class="price-table__price">11,000円〜</dd>
+          <dd class="price-table__note">デザインデータ支給の場合（デザイン込みは30,000円〜）</dd>
+          <dd class="price-table__price">10,000円〜</dd>
         </div>
         <div class="price-table__row">
           <dt class="price-table__name">WordPress<wbr>サイト制作</dt>
-          <dd class="price-table__note">デザインデータ支給・10ページ程度の場合（デザイン込みは165,000円〜）</dd>
-          <dd class="price-table__price">132,000円〜</dd>
+          <dd class="price-table__note">デザインデータ支給・10ページ程度の場合（デザイン込みは150,000円〜）</dd>
+          <dd class="price-table__price">120,000円〜</dd>
         </div>
         <div class="price-table__row">
           <dt class="price-table__name">公開作業の代行</dt>
           <dd class="price-table__note">サーバー・ドメインの設定、WordPressのインストール、SSL（https化）の設定など</dd>
-          <dd class="price-table__price">11,000円〜</dd>
+          <dd class="price-table__price">10,000円〜</dd>
         </div>
         <div class="price-table__row">
           <dt class="price-table__name">保守</dt>
           <dd class="price-table__note">WordPress本体・プラグインの更新、バックアップ、軽微な修正</dd>
-          <dd class="price-table__price">月11,000円</dd>
+          <dd class="price-table__price">月10,000円</dd>
         </div>
       </dl>
-      <p class="pricing__tax">表示価格はすべて税込です。</p>
 
       <?php $pricing_url = mw2_pricing_page_url(); ?>
       <?php if ($pricing_url) : // 料金ページ（固定ページ）を公開するまでは、リンクを出さない ?>

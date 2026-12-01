@@ -1,7 +1,9 @@
 <?php
 /*
  * 料金ページ（スラッグが pricing の固定ページで自動的に使われる）
- * 金額・条件は「料金表_Local反映用_1127.md」（2026-11-27決定）の内容だけを使う。表示価格はすべて税込
+ * 金額・条件は「料金表_Local反映用_1201.md」（2026-12-01決定）の内容だけを使う。
+ * 免税事業者のため消費税は上乗せせず、税の表記も書かない（インボイス登録をしたら税込表示に戻す）
+ * 修正回数・対応日数・保守の回数制限・JSの動きの範囲はサイトに載せない（見積もり・契約時に伝える）
  */
 get_header(); ?>
 
@@ -13,7 +15,6 @@ get_header(); ?>
         <h1 class="page-hero__title" id="page-title"><?php the_title(); ?></h1>
       <?php endwhile; ?>
       <p class="page-hero__lead">ご依頼内容ごとの料金の目安です。ページ数・機能によりお見積もりいたします。</p>
-      <p class="page-hero__tax">表示価格はすべて税込です。</p>
 
       <!-- ページ内の目次（長いページなので、見たい料金へすぐ移動できるように） -->
       <nav class="page-index" aria-label="このページの目次">
@@ -39,12 +40,12 @@ get_header(); ?>
           <div class="price-table__row">
             <dt class="price-table__name">デザインデータ<wbr>支給</dt>
             <dd class="price-table__note">セクション4つ程度（ヘッダー・フッターを除く）・スマホ対応込み</dd>
-            <dd class="price-table__price">11,000円〜</dd>
+            <dd class="price-table__price">10,000円〜</dd>
           </div>
           <div class="price-table__row">
             <dt class="price-table__name">デザイン込み</dt>
             <dd class="price-table__note">セクション4つ程度（ヘッダー・フッターを除く）・スマホ対応込み</dd>
-            <dd class="price-table__price">33,000円〜</dd>
+            <dd class="price-table__price">30,000円〜</dd>
           </div>
           <div class="price-table__row">
             <dt class="price-table__name">それ以上の規模</dt>
@@ -53,28 +54,10 @@ get_header(); ?>
         </dl>
 
         <div class="price-plan__notes">
-          <div class="price-notes">
-            <h3 class="price-notes__title">デザインデータ支給の場合</h3>
-            <ul class="price-notes__list">
-              <li class="price-notes__item">文章・画像はご支給いただきます</li>
-              <li class="price-notes__item">アニメーションはなし、または簡単なものまでです</li>
-              <li class="price-notes__item">スマホ用のデザインがない場合は、PCのデザインをもとにこちらで調整いたします</li>
-            </ul>
-          </div>
-          <div class="price-notes">
-            <h3 class="price-notes__title">デザイン込みの場合</h3>
-            <ul class="price-notes__list">
-              <li class="price-notes__item">デザインの修正は、デザインの完成後2回まで無料です。3回目以降は、内容に応じてお見積もりいたします</li>
-            </ul>
-          </div>
-          <!-- 「アニメーションは簡単なものまで」の中身。以前トップページにあった「JS実装の範囲について」を移したもの -->
-          <div class="price-notes">
-            <h3 class="price-notes__title">JavaScriptでの動きの範囲（どちらのプランも共通）</h3>
-            <ul class="price-notes__list">
-              <li class="price-notes__item">ハンバーガーメニュー・フェードイン・TOPへ戻るボタン・アコーディオンは標準で対応します</li>
-              <li class="price-notes__item">タブ切り替え・モーダル・ローディングなどは、内容に応じてご相談ください</li>
-            </ul>
-          </div>
+          <ul class="price-notes__list">
+            <li class="price-notes__item">デザインデータ支給の場合、文章・画像はご支給いただきます</li>
+            <li class="price-notes__item">スマホ用のデザインがない場合は、PCのデザインをもとにこちらで調整いたします</li>
+          </ul>
         </div>
       </section>
 
@@ -86,22 +69,19 @@ get_header(); ?>
           <div class="price-table__row">
             <dt class="price-table__name">デザインデータ<wbr>支給</dt>
             <dd class="price-table__note">10ページ程度・オリジナルテーマ</dd>
-            <dd class="price-table__price">132,000円〜</dd>
+            <dd class="price-table__price">120,000円〜</dd>
           </div>
           <div class="price-table__row">
             <dt class="price-table__name">デザイン込み</dt>
             <dd class="price-table__note">10ページ程度・オリジナルテーマ</dd>
-            <dd class="price-table__price">165,000円〜</dd>
+            <dd class="price-table__price">150,000円〜</dd>
           </div>
         </dl>
 
         <div class="price-plan__notes">
+          <!-- 「ページ数・機能によりお見積もりいたします」はページ冒頭のリード文にあるので、ここには書かない -->
           <ul class="price-notes__list">
-            <li class="price-notes__item">ページ数・機能によりお見積もりいたします</li>
             <li class="price-notes__item">管理画面から更新できるサイトをお作りします</li>
-            <li class="price-notes__item">構成やデザインの方向性は、制作前のヒアリングとワイヤーフレーム（配置の設計図）ですり合わせます</li>
-            <li class="price-notes__item">デザインの修正は、デザインの完成後2回まで無料です。3回目以降は、内容に応じてお見積もりいたします</li>
-            <li class="price-notes__item">修正1回とは、ご指摘をまとめてお送りいただき、それに対して修正版をご提出するまでを1回とします</li>
           </ul>
         </div>
       </section>
@@ -113,7 +93,7 @@ get_header(); ?>
           <!-- プラン名がない1行だけの表：内容を見出し（dt）にして、料金と組み合わせる -->
           <div class="price-table__row price-table__row--single">
             <dt class="price-table__summary">サーバー・ドメインの設定、WordPressのインストール、SSL（https化）の設定など</dt>
-            <dd class="price-table__price">11,000円〜</dd>
+            <dd class="price-table__price">10,000円〜</dd>
           </div>
         </dl>
 
@@ -130,54 +110,17 @@ get_header(); ?>
         <dl class="price-table">
           <div class="price-table__row price-table__row--single">
             <dt class="price-table__summary">WordPress本体・プラグインの更新、バックアップ、軽微な修正</dt>
-            <dd class="price-table__price">月11,000円</dd>
+            <dd class="price-table__price">月10,000円</dd>
           </div>
         </dl>
 
         <div class="price-plan__notes">
           <ul class="price-notes__list">
-            <li class="price-notes__item">バックアップ：週1回（自動）＋更新作業の前</li>
-            <li class="price-notes__item">
-              軽微な修正：月2回まで・1回のご依頼につき3か所まで（使わなかった回数の繰り越しはありません）
-              <dl class="price-notes__detail">
-                <div class="price-notes__detail-row">
-                  <dt class="price-notes__detail-key">対象の例</dt>
-                  <dd class="price-notes__detail-value">文章の追加・差し替え、誤字の修正、画像の差し替え、リンク先の変更、余白・文字の大きさ・色の小さな調整</dd>
-                </div>
-                <div class="price-notes__detail-row">
-                  <dt class="price-notes__detail-key">対象外（別途お見積もり）</dt>
-                  <dd class="price-notes__detail-value">新しいページの追加、レイアウト・デザインの大きな変更、新しい機能の追加</dd>
-                </div>
-              </dl>
-            </li>
+            <li class="price-notes__item">軽微な修正の例：文章の追加・差し替え、誤字の修正、画像の差し替え、リンク先の変更、余白・文字の大きさ・色の小さな調整</li>
+            <li class="price-notes__item">新しいページの追加、レイアウト・デザインの大きな変更、新しい機能の追加は、別途お見積もりいたします</li>
             <li class="price-notes__item">サイトが表示されないなどの緊急時は、確認しだい優先して対応いたします</li>
           </ul>
         </div>
-      </section>
-
-      <!-- ---------- 対応について（全プラン共通） ----------
-           料金のカードと見分けられるよう、カードにはせず線で区切る -->
-      <section class="support" aria-labelledby="support-title">
-        <h2 class="support__title" id="support-title">対応について<span class="support__sub">全プラン共通</span></h2>
-        <dl class="support__list">
-          <div class="support__item">
-            <dt class="support__key">営業日</dt>
-            <dd class="support__value">平日（土日祝を除く）</dd>
-          </div>
-          <div class="support__item">
-            <dt class="support__key">ご返信</dt>
-            <dd class="support__value">1営業日以内</dd>
-          </div>
-          <!-- 修正の日数は「制作中」と「保守」で分ける（制作中のデザイン修正は量が多いこともあるため） -->
-          <div class="support__item">
-            <dt class="support__key">制作中の修正</dt>
-            <dd class="support__value">内容を確認して、対応日数の目安をお伝えします（目安：3営業日以内）</dd>
-          </div>
-          <div class="support__item">
-            <dt class="support__key">保守の軽微な修正</dt>
-            <dd class="support__value">3営業日以内</dd>
-          </div>
-        </dl>
       </section>
     </div>
   </div>
@@ -226,7 +169,7 @@ get_header(); ?>
             <p class="pill-tag">デザイン込みのプラン</p>
           </div>
           <span class="flow__icon" aria-hidden="true"><svg class="flow__icon-svg" fill="currentColor"><use href="#flow-icon-design"/></svg></span>
-          <p class="flow__text">構成やデザインの方向性をワイヤーフレーム（配置の設計図）ですり合わせてから、デザインをお作りします。デザインの修正は、完成後2回まで無料です。</p>
+          <p class="flow__text">構成やデザインの方向性をワイヤーフレーム（配置の設計図）ですり合わせてから、デザインをお作りします。</p>
         </li>
         <li class="flow__step">
           <div class="flow__head">
@@ -242,7 +185,7 @@ get_header(); ?>
             <h3 class="flow__title">ご確認・修正</h3>
           </div>
           <span class="flow__icon" aria-hidden="true"><svg class="flow__icon-svg" fill="currentColor"><use href="#flow-icon-check"/></svg></span>
-          <p class="flow__text">できあがったページをご確認いただきます。修正は内容を確認して、対応日数の目安をお伝えします（目安：3営業日以内）。</p>
+          <p class="flow__text">できあがったページをご確認いただき、修正に対応します。</p>
         </li>
         <li class="flow__step">
           <div class="flow__head">
