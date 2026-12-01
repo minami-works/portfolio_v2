@@ -123,7 +123,8 @@
         <div class="section__head section__head--split">
           <div>
             <h2 class="section__title">画面</h2>
-            <p class="section__lead"><?php echo esc_html($tablet ? 'PC・タブレット・スマートフォン' : 'PCとスマートフォン'); ?>での表示を、実際の画面で掲載しています。</p>
+            <!-- 改行位置を <wbr> で決めるため、出し分ける語句も文字列ではなくHTMLで書く -->
+            <p class="section__lead wbr-wrap"><?php if ($tablet) : ?>PC・<wbr>タブレット・<wbr>スマートフォン<?php else : ?>PCと<wbr>スマートフォン<?php endif; ?>での<wbr>表示を、<wbr>実際の画面で<wbr>掲載しています。</p>
           </div>
           <p class="screens__hint">画像をクリックすると拡大できます</p>
         </div>

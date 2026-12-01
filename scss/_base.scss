@@ -60,6 +60,15 @@ p, dd, li {
   white-space: nowrap;
 }
 
+// 改行してよい位置を、HTMLの <wbr> で決める（それ以外の位置では改行しない）
+// auto-phrase に対応していない Safari（iPhone）でも「ペー／ジ」のような途中改行が起きないよう、
+// テーマに直接書いた見出し・リード文・表の説明などの目立つ文章に付ける
+// ※ 管理画面から入る文章には <wbr> を入れられないので付けない
+.wbr-wrap {
+  word-break: keep-all;
+  overflow-wrap: break-word; // <wbr> の入れ忘れで1かたまりが行より長いときは、はみ出さずに折り返す
+}
+
 ul, ol {
   padding: 0;
   list-style: none;

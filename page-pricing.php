@@ -14,7 +14,7 @@ get_header(); ?>
       <?php while (have_posts()) : the_post(); ?>
         <h1 class="page-hero__title" id="page-title"><?php the_title(); ?></h1>
       <?php endwhile; ?>
-      <p class="page-hero__lead">ご依頼内容ごとの料金の目安です。ページ数・機能によりお見積もりいたします。</p>
+      <p class="page-hero__lead wbr-wrap">ご依頼内容ごとの<wbr>料金の目安です。<wbr>ページ数・<wbr>機能により<wbr>お見積もりいたします。</p>
 
       <!-- ページ内の目次（長いページなので、見たい料金へすぐ移動できるように） -->
       <nav class="page-index" aria-label="このページの目次">
@@ -39,12 +39,12 @@ get_header(); ?>
         <dl class="price-table">
           <div class="price-table__row">
             <dt class="price-table__name">デザインデータ<wbr>支給</dt>
-            <dd class="price-table__note">セクション4つ程度（ヘッダー・フッターを除く）・スマホ対応込み</dd>
+            <dd class="price-table__note wbr-wrap">セクション4つ程度<wbr>（ヘッダー・<wbr>フッターを除く）・<wbr>スマホ対応込み</dd>
             <dd class="price-table__price">10,000円〜</dd>
           </div>
           <div class="price-table__row">
             <dt class="price-table__name">デザイン込み</dt>
-            <dd class="price-table__note">セクション4つ程度（ヘッダー・フッターを除く）・スマホ対応込み</dd>
+            <dd class="price-table__note wbr-wrap">セクション4つ程度<wbr>（ヘッダー・<wbr>フッターを除く）・<wbr>スマホ対応込み</dd>
             <dd class="price-table__price">30,000円〜</dd>
           </div>
           <div class="price-table__row">
@@ -68,12 +68,12 @@ get_header(); ?>
           <!-- LP制作と同じく「データ支給 → デザイン込み」（安い順）に並べる -->
           <div class="price-table__row">
             <dt class="price-table__name">デザインデータ<wbr>支給</dt>
-            <dd class="price-table__note">10ページ程度・オリジナルテーマ</dd>
+            <dd class="price-table__note wbr-wrap">10ページ程度・<wbr>オリジナルテーマ</dd>
             <dd class="price-table__price">120,000円〜</dd>
           </div>
           <div class="price-table__row">
             <dt class="price-table__name">デザイン込み</dt>
-            <dd class="price-table__note">10ページ程度・オリジナルテーマ</dd>
+            <dd class="price-table__note wbr-wrap">10ページ程度・<wbr>オリジナルテーマ</dd>
             <dd class="price-table__price">150,000円〜</dd>
           </div>
         </dl>
@@ -92,7 +92,7 @@ get_header(); ?>
         <dl class="price-table">
           <!-- プラン名がない1行だけの表：内容を見出し（dt）にして、料金と組み合わせる -->
           <div class="price-table__row price-table__row--single">
-            <dt class="price-table__summary">サーバー・ドメインの設定、WordPressのインストール、SSL（https化）の設定など</dt>
+            <dt class="price-table__summary wbr-wrap">サーバー・<wbr>ドメインの設定、<wbr>WordPressの<wbr>インストール、<wbr>SSL（https化）の<wbr>設定など</dt>
             <dd class="price-table__price">10,000円〜</dd>
           </div>
         </dl>
@@ -109,7 +109,7 @@ get_header(); ?>
         <h2 class="price-plan__title" id="plan-maintenance-title">保守</h2>
         <dl class="price-table">
           <div class="price-table__row price-table__row--single">
-            <dt class="price-table__summary">WordPress本体・プラグインの更新、バックアップ、軽微な修正</dt>
+            <dt class="price-table__summary wbr-wrap">WordPress本体・<wbr>プラグインの更新、<wbr>バックアップ、<wbr>軽微な修正</dt>
             <dd class="price-table__price">月10,000円</dd>
           </div>
         </dl>

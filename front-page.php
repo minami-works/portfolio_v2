@@ -25,7 +25,7 @@
       <div class="hero__text">
         <p class="hero__name">Minami Gouda<span class="hero__role">北海道のWebコーダー</span></p>
         <h1 class="hero__title" id="hero-title">確認を先に、<br>手戻りを少なく。</h1>
-        <p class="hero__lead">LP制作を中心に、WordPressでの更新しやすいサイトづくりまでお手伝いしています。<br><span class="nowrap">気になる点は</span>作業に入る前に<span class="nowrap">まとめてお聞きし、</span><span class="nowrap">途中での作り直しを減らします。</span></p>
+        <p class="hero__lead wbr-wrap">LP制作を<wbr>中心に、<wbr>WordPressでの<wbr>更新しやすい<wbr>サイトづくりまで<wbr>お手伝いしています。<br>気になる点は<wbr>作業に入る前に<wbr>まとめてお聞きし、<wbr>途中での作り直しを減らします。</p>
         <div class="hero__buttons">
           <a class="button button--primary" href="#contact">相談してみる</a>
           <a class="button button--outline" href="#works">制作実績を見る</a>
@@ -56,7 +56,7 @@
     <div class="container">
       <div class="section__head">
         <h2 class="section__title" id="works-title">制作実績</h2>
-        <p class="section__lead">担当範囲・使用技術・制作期間をまとめています。</p>
+        <p class="section__lead wbr-wrap">担当範囲・<wbr>使用技術・<wbr>制作期間を<wbr>まとめています。</p>
       </div>
 
       <?php
@@ -153,7 +153,7 @@
   <section class="section" id="about" aria-labelledby="about-title">
     <div class="container">
       <div class="section__head">
-        <h2 class="section__title" id="about-title">接客業と並行して、独学でコーダーに</h2>
+        <h2 class="section__title wbr-wrap" id="about-title">接客業と<wbr>並行して、<wbr>独学で<wbr>コーダーに</h2>
       </div>
       <div class="about">
         <div class="about__body">
@@ -173,11 +173,11 @@
           <dl class="about__facts">
             <div class="about__fact">
               <dt class="about__fact-key">拠点</dt>
-              <dd class="about__fact-value">北海道（リモートで対応）</dd>
+              <dd class="about__fact-value wbr-wrap">北海道<wbr>（リモートで対応）</dd>
             </div>
             <div class="about__fact">
               <dt class="about__fact-key">得意なこと</dt>
-              <dd class="about__fact-value">LP制作、WordPressでのサイト制作</dd>
+              <dd class="about__fact-value wbr-wrap">LP制作、<wbr>WordPressでの<wbr>サイト制作</dd>
             </div>
             <div class="about__fact">
               <dt class="about__fact-key">返信</dt>
@@ -205,19 +205,19 @@
         <tbody>
           <tr class="skills__row">
             <th class="skills__name" scope="row">HTML / CSS</th>
-            <td class="skills__note">セマンティックなマークアップ、Sass、BEM設計、レスポンシブ対応</td>
+            <td class="skills__note wbr-wrap">セマンティックな<wbr>マークアップ、<wbr>Sass、<wbr>BEM設計、<wbr>レスポンシブ対応</td>
           </tr>
           <tr class="skills__row">
             <th class="skills__name" scope="row">JavaScript</th>
-            <td class="skills__note">DOM操作、スクロール演出、フォーム制御、軽量なUI実装</td>
+            <td class="skills__note wbr-wrap">DOM操作、<wbr>スクロール演出、<wbr>フォーム制御、<wbr>軽量なUI実装</td>
           </tr>
           <tr class="skills__row">
             <th class="skills__name" scope="row">WordPress</th>
-            <td class="skills__note">オリジナルテーマ制作、カスタム投稿、ACFでの更新しやすい管理画面</td>
+            <td class="skills__note wbr-wrap">オリジナルテーマ制作、<wbr>カスタム投稿、<wbr>ACFでの<wbr>更新しやすい<wbr>管理画面</td>
           </tr>
           <tr class="skills__row">
             <th class="skills__name" scope="row">レスポンシブ</th>
-            <td class="skills__note">スマートフォン表示の崩れを防ぐ設計、主要ブラウザでの表示確認</td>
+            <td class="skills__note wbr-wrap">スマートフォン表示の<wbr>崩れを防ぐ設計、<wbr>主要ブラウザでの<wbr>表示確認</td>
           </tr>
           <tr class="skills__row">
             <th class="skills__name" scope="row">ツール</th>
@@ -233,29 +233,29 @@
     <div class="container">
       <div class="section__head">
         <h2 class="section__title" id="pricing-title">料金の目安</h2>
-        <p class="section__lead">ページ数・機能によりお見積もりいたします。</p>
+        <p class="section__lead wbr-wrap">ページ数・<wbr>機能により<wbr>お見積もりいたします。</p>
       </div>
 
       <!-- トップでは各メニューの最低料金だけを見せ、細かい条件は料金ページ（page-pricing.php）にまとめる -->
       <dl class="price-table">
         <div class="price-table__row">
           <dt class="price-table__name">LP制作</dt>
-          <dd class="price-table__note">デザインデータ支給の場合（デザイン込みは30,000円〜）</dd>
+          <dd class="price-table__note wbr-wrap">デザインデータ支給の場合<wbr>（デザイン込みは30,000円〜）</dd>
           <dd class="price-table__price">10,000円〜</dd>
         </div>
         <div class="price-table__row">
           <dt class="price-table__name">WordPress<wbr>サイト制作</dt>
-          <dd class="price-table__note">デザインデータ支給・10ページ程度の場合（デザイン込みは150,000円〜）</dd>
+          <dd class="price-table__note wbr-wrap">デザインデータ支給・<wbr>10ページ程度の場合<wbr>（デザイン込みは150,000円〜）</dd>
           <dd class="price-table__price">120,000円〜</dd>
         </div>
         <div class="price-table__row">
           <dt class="price-table__name">公開作業の代行</dt>
-          <dd class="price-table__note">サーバー・ドメインの設定、WordPressのインストール、SSL（https化）の設定など</dd>
+          <dd class="price-table__note wbr-wrap">サーバー・<wbr>ドメインの設定、<wbr>WordPressの<wbr>インストール、<wbr>SSL（https化）の<wbr>設定など</dd>
           <dd class="price-table__price">10,000円〜</dd>
         </div>
         <div class="price-table__row">
           <dt class="price-table__name">保守</dt>
-          <dd class="price-table__note">WordPress本体・プラグインの更新、バックアップ、軽微な修正</dd>
+          <dd class="price-table__note wbr-wrap">WordPress本体・<wbr>プラグインの更新、<wbr>バックアップ、<wbr>軽微な修正</dd>
           <dd class="price-table__price">月10,000円</dd>
         </div>
       </dl>
@@ -277,8 +277,8 @@
     <div class="container contact">
       <div class="contact__info">
         <h2 class="section__title" id="contact-title">お問い合わせ</h2>
-        <p class="contact__text">コーディングのご依頼・ご相談はこちらから。<br>「こんなことは頼めますか？」といった段階のご質問も歓迎です。</p>
-        <p class="contact__text contact__text--note">原則1営業日以内にご返信します（お休み・営業時間外の場合は翌営業日中）。</p>
+        <p class="contact__text wbr-wrap">コーディングの<wbr>ご依頼・<wbr>ご相談は<wbr>こちらから。<br>「こんなことは<wbr>頼めますか？」<wbr>といった段階の<wbr>ご質問も<wbr>歓迎です。</p>
+        <p class="contact__text contact__text--note wbr-wrap">原則1営業日以内に<wbr>ご返信します<wbr>（お休み・<wbr>営業時間外の場合は<wbr>翌営業日中）。</p>
         <ul class="contact__links">
           <li><a class="text-link" href="https://github.com/minami-works" target="_blank" rel="noopener">GitHub（minami-works）</a></li>
           <li><a class="text-link" href="https://x.com/mnm_codes" target="_blank" rel="noopener">X（@mnm_codes）</a></li>
@@ -303,7 +303,7 @@
         </div>
         <?php $privacy_url = get_privacy_policy_url() ? get_privacy_policy_url() : home_url('/privacy-policy/'); ?>
         <!-- 入力途中の内容が消えないよう、プライバシーポリシーは別タブで開く -->
-        <p class="contact-form__note"><a class="text-link" href="<?php echo esc_url($privacy_url); ?>" target="_blank" rel="noopener">プライバシーポリシー</a>をご確認のうえ、同意いただける場合は送信してください。</p>
+        <p class="contact-form__note wbr-wrap"><a class="text-link" href="<?php echo esc_url($privacy_url); ?>" target="_blank" rel="noopener">プライバシーポリシー</a>を<wbr>ご確認のうえ、<wbr>同意いただける場合は<wbr>送信してください。</p>
         <button class="button button--primary contact-form__submit" type="submit">送信する</button>
       </form>
     </div>
