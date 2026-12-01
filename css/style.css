@@ -95,6 +95,11 @@ p, dd, li {
   white-space: nowrap;
 }
 
+.wbr-wrap {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
 ul, ol {
   padding: 0;
   list-style: none;
