@@ -605,12 +605,6 @@ button {
   margin-top: 16px;
   color: var(--color-text-sub);
 }
-.page-hero__tax {
-  font-size: 14px;
-  line-height: 24px;
-  margin-top: 8px;
-  color: var(--color-text-sub);
-}
 
 .page-index {
   margin-top: 32px;
@@ -1155,12 +1149,6 @@ button {
   color: var(--color-text-sub);
 }
 
-.pricing__tax {
-  font-size: 14px;
-  line-height: 24px;
-  margin-top: 16px;
-  color: var(--color-text-sub);
-}
 .pricing__more {
   margin-top: 32px;
 }
@@ -1200,17 +1188,9 @@ button {
   }
 }
 .price-plan__notes {
-  display: grid;
-  gap: 24px;
   margin-top: 24px;
 }
 
-.price-notes__title {
-  font-size: 14px;
-  line-height: 24px;
-  margin-bottom: 8px;
-  font-weight: 700;
-}
 .price-notes__list {
   display: grid;
   gap: 8px;
@@ -1232,69 +1212,6 @@ button {
   height: 4px;
   background-color: var(--color-line-strong);
   border-radius: 50%;
-}
-.price-notes__detail {
-  display: grid;
-  gap: 8px;
-  margin-top: 8px;
-  padding-left: 16px;
-  border-left: 2px solid var(--color-line);
-}
-.price-notes__detail-key {
-  font-weight: 500;
-  color: var(--color-text);
-}
-.price-notes__detail-value {
-  color: var(--color-text-sub);
-  word-break: normal;
-}
-
-.support {
-  margin-top: 16px;
-  padding-top: 32px;
-  border-top: 1px solid var(--color-line-strong);
-}
-.support__title {
-  font-size: 18px;
-  line-height: 32px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0 16px;
-  font-weight: 700;
-}
-.support__sub {
-  font-size: 13px;
-  line-height: 24px;
-  font-weight: 400;
-  color: var(--color-text-sub);
-}
-.support__list {
-  margin-top: 16px;
-}
-.support__item {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  padding-block: 16px;
-}
-.support__item + .support__item {
-  border-top: 1px solid var(--color-line);
-}
-@media (min-width: 761px) {
-  .support__item {
-    grid-template-columns: 10em minmax(0, 1fr);
-    gap: 24px;
-  }
-}
-.support__key {
-  font-size: 14px;
-  line-height: 24px;
-  color: var(--color-text-sub);
-}
-.support__value {
-  font-size: 16px;
-  line-height: 32px;
-  font-weight: 500;
 }
 
 .flow {

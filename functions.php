@@ -93,7 +93,7 @@ function mw2_ogp() {
     $type        = 'article';
   } elseif (is_page('pricing')) {
     // 料金ページ：トップと同じ説明文だと検索結果で見分けがつかないので、専用の説明文にする
-    $description = 'Webコーダー Minami Gouda の料金ページ。LP制作・WordPressサイト制作・公開作業の代行・保守の料金（税込）と、制作の流れをまとめています。';
+    $description = 'Webコーダー Minami Gouda の料金ページ。LP制作・WordPressサイト制作・公開作業の代行・保守の料金と、制作の流れをまとめています。';
     $url         = get_permalink();
     $type        = 'article';
   } else {
