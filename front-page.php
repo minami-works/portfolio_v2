@@ -262,7 +262,7 @@
 
       <?php $pricing_url = mw2_pricing_page_url(); ?>
       <?php if ($pricing_url) : // 料金ページ（固定ページ）を公開するまでは、リンクを出さない ?>
-        <p class="pricing__more"><a class="button button--outline" href="<?php echo esc_url($pricing_url); ?>">料金の詳細と制作の流れを見る</a></p>
+        <p class="pricing__more"><a class="button button--outline pricing__more-button" href="<?php echo esc_url($pricing_url); ?>">料金の詳細と制作の流れを見る</a></p>
       <?php endif; ?>
 
       <div class="cta">
