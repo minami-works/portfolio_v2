@@ -323,7 +323,7 @@ button {
   font-size: 14px;
   line-height: 24px;
   color: var(--color-text-sub);
-  word-break: auto-phrase;
+  word-break: keep-all;
 }
 .cta__lead {
   font-size: 18px;

@@ -136,7 +136,9 @@
   &__text {
     @include text(14px, 24px);
     color: var(--color-text-sub);
-    word-break: auto-phrase; // 折り返すときは「お聞／かせ」のような単語の途中ではなく、文節の切れ目で
+    // 折り返すのは、HTMLの <wbr> を入れた文節の切れ目だけにする（「お聞か／せ」のような途中改行を防ぐ）
+    // ※ auto-phrase は Safari が未対応で、Chrome でも長い文だと単語の途中で折り返してしまうため使わない
+    word-break: keep-all;
   }
 
   &__lead {

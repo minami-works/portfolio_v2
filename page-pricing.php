@@ -198,7 +198,7 @@ get_header(); ?>
       </ol>
 
       <div class="cta">
-        <p class="cta__text"><strong class="cta__lead">仕様が決まる前のご相談も受け付けています。</strong>ご希望の内容とご予算をお聞かせいただければ、対応範囲とお見積もりをお返しします。</p>
+        <p class="cta__text"><strong class="cta__lead">仕様が決まる前の<wbr>ご相談も<wbr>受け付けています。</strong>ご希望の<wbr>内容と<wbr>ご予算を<wbr>お聞かせいただければ、<wbr>対応範囲と<wbr>お見積もりを<wbr>お返しします。</p>
         <a class="button button--primary cta__button" href="<?php echo esc_url(home_url('/#contact')); ?>">相談してみる</a>
       </div>
     </div>
