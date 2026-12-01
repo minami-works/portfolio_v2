@@ -87,6 +87,16 @@
   &__more {
     margin-top: 32px;
   }
+
+  // 320px幅の画面でも「料金の詳細と制作の流れを見る」が1行に収まるように、SPだけ左右の余白を減らす
+  // （本文の幅 272px ＞ 文字 約219px ＋ 余白 24px×2 ＋ 枠線 1px×2）
+  &__more-button {
+    padding-inline: 24px;
+
+    @include pc {
+      padding-inline: 32px; // PCは .button と同じ
+    }
+  }
 }
 
 // ---------- 料金のカード ----------
